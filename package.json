@@ -1,0 +1,41 @@
+{
+  "name": "@tokeniza/caas-sdk",
+  "version": "1.0.0",
+  "description": "JavaScript SDK for the CaaS (Crypto as a Service) API by Tokeniza",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "module": "dist/esm/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/esm/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc && tsc -p tsconfig.esm.json",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "keywords": [
+    "tokeniza",
+    "caas",
+    "crypto",
+    "erc20",
+    "blockchain",
+    "sdk"
+  ],
+  "author": "Tokeniza",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexjavabraz/caas-js-sdk.git"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "typescript": "^5.5.0"
+  }
+}
